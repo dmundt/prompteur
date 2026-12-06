@@ -29,6 +29,7 @@ Host tests use `PROMPTEUR_CODE_PATH` if set, then `VSCODE_EXECUTABLE_PATH`, a lo
 - Markdown: dense English only. No filler, fluff, or narrative prose. Use concise facts, lists, tables, and direct instructions. Keep prompt text functional and brief. Preserve third-party/legal notices verbatim.
 - Before 1.0.0, treat releases as public betas. Document breaking format/metadata changes and assess migration and compatibility for existing users.
 - Keep UI boring, simple, functional, and native. Every visible element must serve a requirement or usability need.
+- Find VS Code icons in the [Codicon catalog](https://microsoft.github.io/vscode-codicons/dist/codicon.html).
 - Marketplace README introduction: 5–15 factual, scannable lines. No hype, unverifiable claims, or filler.
 - Keep README current; log only user-facing changes in CHANGELOG. Do not log internal refactors, tests, or tooling.
 - Update related docs with code. Keep [docs/INDEX.md](./docs/INDEX.md) synchronized.
@@ -38,6 +39,12 @@ Host tests use `PROMPTEUR_CODE_PATH` if set, then `VSCODE_EXECUTABLE_PATH`, a lo
 - Never contradict an accepted ADR; supersede it with a new ADR.
 - Add dependencies only when required; update manifest and lockfile together.
 - Comment only when clarification is needed.
+
+## Editorial references
+
+- Use [**The Chicago Manual of Style (CMOS)**](https://www.chicagomanualofstyle.org/) for comprehensive grammar, punctuation, citations, and editorial style.
+- Use the [**Microsoft Writing Style Guide**](https://learn.microsoft.com/en-us/style-guide/welcome/) for technical documentation and software wording: simple, conversational, and suitable for global English.
+- Use the [**Google Developer Documentation Style Guide**](https://developers.google.com/style) for user-focused technical documentation practices.
 
 ## GitHub issues
 
